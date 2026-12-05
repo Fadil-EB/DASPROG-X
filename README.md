@@ -10,7 +10,6 @@
     <header>
         <h1>📦 Sistem Pengadaan Barang</h1>
     </header>
-
     <div class="container">
         {% if stok_menipis %}
         <div class="alert-warning">
@@ -22,7 +21,6 @@
             </ul>
         </div>
         {% endif %}
-
         <section class="card">
             <h2>Daftar Stok Barang</h2>
             <table>
@@ -72,7 +70,6 @@
                     <button type="submit" class="btn btn-primary">Tambah Barang</button>
                 </form>
             </section>
-
             <section class="card">
                 <h2>Form Pengadaan Barang</h2>
                 <form action="/buat_pengadaan" method="POST">
@@ -100,7 +97,6 @@
                 </form>
             </section>
         </div>
-
         <section class="card">
             <h2>Riwayat Pengadaan</h2>
             {% if not daftar_riwayat %}
