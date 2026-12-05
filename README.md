@@ -11,7 +11,7 @@
         <h1>📦 Sistem Pengadaan Barang</h1>
     </header>
     <div class="container">
-        {% if stok_menipis %}
+        stok_menipis
         <div class="alert-warning">
             <strong>⚠️ Perhatian: Stok Menipis!</strong>
             <ul>
